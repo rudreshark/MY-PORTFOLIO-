@@ -2,6 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=RUDRESHA%20R.%20K.&fontSize=55&fontAlignY=38&color=0:07111F,50:0B1F33,100:123F67&fontColor=FFFFFF&desc=CYBERSECURITY%20%7C%20VAPT%20%7C%20THREAT%20DETECTION&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-View_Live_Site-3CC8D8?style=for-the-badge&logo=github&logoColor=07111F)](https://rudreshark.github.io/MY-PORTFOLIO-/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rudresha-rk-b73634336)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rudresharkr@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rudreshark)
